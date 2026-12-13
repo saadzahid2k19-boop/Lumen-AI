@@ -1,0 +1,94 @@
+{
+ "data": {
+  "posts": 21943,
+  "clickbait_percent": 25.0,
+  "train": 15801,
+  "choose": 1755,
+  "test": 4387
+ },
+ "baselines": {
+  "always_not_clickbait": {
+   "accuracy": 0.7499,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "auc": 0.5,
+   "mse_vs_raters": 0.1745
+  },
+  "tfidf_logistic_regression": {
+   "accuracy": 0.8138,
+   "precision": 0.6989,
+   "recall": 0.4485,
+   "f1": 0.5464,
+   "auc": 0.8264,
+   "mse_vs_raters": 0.0567
+  }
+ },
+ "fine_tuned": {
+  "accuracy": 0.8466,
+  "precision": 0.6752,
+  "recall": 0.7448,
+  "f1": 0.7083,
+  "auc": 0.9131,
+  "mse_vs_raters": 0.0266
+ },
+ "base_model": "roberta-base",
+ "training": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5646,
+   "valid_f1": 0.7249,
+   "valid_mse": 0.0274,
+   "seconds": 68
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5373,
+   "valid_f1": 0.6799,
+   "valid_mse": 0.0232,
+   "seconds": 62
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5263,
+   "valid_f1": 0.7021,
+   "valid_mse": 0.0237,
+   "seconds": 64
+  }
+ ],
+ "speed_ms_per_headline": {
+  "gpu": 0.426,
+  "cpu": 7.78
+ },
+ "gpu_memory_peak_gb": 3.59,
+ "mind": {
+  "headlines": 65238,
+  "clickbait_percent": 18.8,
+  "click_rate_percent_clickbait": 3.06,
+  "click_rate_percent_not_clickbait": 4.69,
+  "times_shown_clickbait": 1056522,
+  "times_shown_not_clickbait": 1684476,
+  "most_clickbait": [
+   "Significant others",
+   "No Quid Pro Quo?",
+   "Rand the ridiculous",
+   "Stars who came out",
+   "A Modest Proposal",
+   "Get Everything Right Or Something Will Break",
+   "The System Was Blinking Red",
+   "There Is Nothing This Man Can't Wreck",
+   "Don't Get Your Hopes Up",
+   "The Infertility Secret I Kept From My Mother",
+   "I Gave Up On Love, And It Was One Of The Best Decisions I Ever Made",
+   "Ways of Being"
+  ],
+  "least_clickbait": [
+   "Prince William and Kate Middleton arrive in Pakistan for royal tour",
+   "U.S. troops leaving Syria for western Iraq as Kurds look to withdraw amid cease-fire",
+   "SpaceX's Falcon 9 rocket to launch 60 Starlink satellites from Cape Canaveral",
+   "U.S. to evacuate 1,000 troops from northern Syria, defense secretary says",
+   "Pres. Trump: ISIS leader al-Baghdadi dead after US military raid in Syria",
+   "North Korea launches two projectiles into sea, Japan and South Korea say"
+  ]
+ }
+}

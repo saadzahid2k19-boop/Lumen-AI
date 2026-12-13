@@ -1,0 +1,10 @@
+# what the automatic tests need (no PyTorch, no GPU)
+requests
+pandas
+numpy
+scipy
+scikit-learn
+fastapi
+httpx
+mcp
+pytest

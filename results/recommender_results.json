@@ -1,0 +1,84 @@
+{
+ "test_day": "2019-11-15 (MIND small dev)",
+ "text_model": "BAAI/bge-small-en-v1.5",
+ "baselines": {
+  "random": {
+   "auc": 0.5008,
+   "mrr": 0.2189,
+   "ndcg@5": 0.2239,
+   "ndcg@10": 0.2868,
+   "impressions": 73152
+  },
+  "most_popular": {
+   "auc": 0.5318,
+   "mrr": 0.2382,
+   "ndcg@5": 0.246,
+   "ndcg@10": 0.3098,
+   "impressions": 73152
+  },
+  "same_topic_as_history": {
+   "auc": 0.5966,
+   "mrr": 0.2716,
+   "ndcg@5": 0.2909,
+   "ndcg@10": 0.3535,
+   "impressions": 73152
+  },
+  "headline_similarity": {
+   "auc": 0.6262,
+   "mrr": 0.2982,
+   "ndcg@5": 0.3241,
+   "ndcg@10": 0.385,
+   "impressions": 73152
+  }
+ },
+ "recommender": {
+  "auc": 0.6394,
+  "mrr": 0.2966,
+  "ndcg@5": 0.3265,
+  "ndcg@10": 0.3908,
+  "impressions": 73152
+ },
+ "training": [
+  {
+   "epoch": 1,
+   "train_loss": 1.4296,
+   "valid_auc": 0.638,
+   "valid_ndcg@10": 0.3586,
+   "seconds": 14.1
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.3806,
+   "valid_auc": 0.6383,
+   "valid_ndcg@10": 0.3599,
+   "seconds": 14.1
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.3653,
+   "valid_auc": 0.646,
+   "valid_ndcg@10": 0.367,
+   "seconds": 13.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.3525,
+   "valid_auc": 0.6491,
+   "valid_ndcg@10": 0.3712,
+   "seconds": 13.4
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.3429,
+   "valid_auc": 0.6467,
+   "valid_ndcg@10": 0.3726,
+   "seconds": 15.9
+  }
+ ],
+ "best_round": 4,
+ "trainable_numbers": 470113,
+ "clicks_learned_from": 189519,
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "gpu_memory_peak_gb": 0.83,
+ "published_reference": "NRMS on MIND small is usually reported around AUC 0.66-0.68"
+}

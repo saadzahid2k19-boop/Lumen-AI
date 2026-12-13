@@ -1,0 +1,9 @@
+requests
+pandas
+numpy
+scipy
+transformers
+scikit-learn
+fastapi
+uvicorn
+mcp

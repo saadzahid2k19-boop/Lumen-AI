@@ -1,0 +1,35 @@
+{
+ "stories": 2000,
+ "topic_guess_accuracy_on_mind": 0.7673,
+ "topics": {
+  "news": 1023,
+  "sports": 239,
+  "finance": 163,
+  "lifestyle": 112,
+  "health": 95,
+  "music": 92,
+  "travel": 46,
+  "movies": 45,
+  "video": 41,
+  "foodanddrink": 34,
+  "weather": 33,
+  "tv": 31,
+  "entertainment": 31,
+  "autos": 15
+ },
+ "flagged_clickbait": 580,
+ "rewritten": 580,
+ "new_gemini_rewrites_this_run": 580,
+ "rewrites_still_clickbait": 100,
+ "average_clickbait_before": 0.684,
+ "average_clickbait_after": 0.33,
+ "user_encoder_numbers": 296961,
+ "numpy_vs_pytorch_biggest_difference": 1.023674747635539e-06,
+ "file_sizes_kb": {
+  "articles.json": 1149,
+  "parity.json": 22,
+  "user_encoder.bin": 1160,
+  "user_encoder.json": 1,
+  "vectors.bin": 2000
+ }
+}

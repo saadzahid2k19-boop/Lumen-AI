@@ -1,0 +1,11 @@
+config.json
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+/data/
+/models/
+/logs/
+node_modules/
+frontend/dist/

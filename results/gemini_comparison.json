@@ -1,0 +1,129 @@
+{
+ "posts": 400,
+ "fine_tuned_roberta": {
+  "accuracy": 0.83,
+  "precision": 0.6724,
+  "recall": 0.7222,
+  "f1": 0.6964,
+  "auc": 0.8998,
+  "mse_vs_raters": 0.0328
+ },
+ "gemini_3_1_flash_lite": {
+  "accuracy": 0.7975,
+  "precision": 0.6452,
+  "recall": 0.5556,
+  "f1": 0.597,
+  "auc": 0.8009,
+  "mse_vs_raters": 0.0826
+ },
+ "gemini_wrong_length_replies": 0,
+ "agreement_percent": 82.8,
+ "gemini_cost": {
+  "requests": 20,
+  "tokens_in": 10094,
+  "tokens_out": 1626,
+  "seconds_per_headline": 0.338,
+  "us_dollars_per_1000_headlines": 0.0124,
+  "note": "paid-tier list price; free tier costs nothing but allows only a limited number of requests a day"
+ },
+ "rewriting": {
+  "headlines": 60,
+  "average_clickbait_before": 0.664,
+  "average_clickbait_after": 0.317,
+  "no_longer_clickbait_percent": 80.0,
+  "rewrite_words_found_in_article_percent": 79.5,
+  "average_words": 11.8,
+  "examples": [
+   {
+    "original": "10 men whose #DesertIslandDiscs you must listen to",
+    "rewrite": "Ten men featured on the Desert Island Discs radio program",
+    "clickbait_before": 0.78,
+    "clickbait_after": 0.55
+   },
+   {
+    "original": "Watch a scary number of adults -- and one really stoned teen -- confuse Obamacare &amp; ACA",
+    "rewrite": "The Affordable Care Act and Obamacare are the same healthcare policy",
+    "clickbait_before": 0.64,
+    "clickbait_after": 0.25
+   },
+   {
+    "original": "6-year-old boy sees man lying in parking lot; what he did next saved the man's life",
+    "rewrite": "A six-year-old boy helped save a man found lying in a parking lot",
+    "clickbait_before": 0.68,
+    "clickbait_after": 0.4
+   },
+   {
+    "original": "Detectives have found new avenues of work in #politics",
+    "rewrite": "Political candidates in Maharashtra are hiring detectives to spy on opponents",
+    "clickbait_before": 0.53,
+    "clickbait_after": 0.23
+   },
+   {
+    "original": "How Normal Is Your Morning Routine?",
+    "rewrite": "How Does Your Morning Routine Compare To Everyone Else’s?",
+    "clickbait_before": 0.85,
+    "clickbait_after": 0.81
+   },
+   {
+    "original": "19 times Mother Nature proved to be terrifying in 2016",
+    "rewrite": "Nineteen instances of dangerous or unpredictable natural events in 2016",
+    "clickbait_before": 0.82,
+    "clickbait_after": 0.64
+   },
+   {
+    "original": "Scientists create an artificial brain connection that LEARNS like the human mind",
+    "rewrite": "Scientists have developed an artificial brain connection that learns autonomously",
+    "clickbait_before": 0.55,
+    "clickbait_after": 0.39
+   },
+   {
+    "original": "Is South Africa heading for civil war?",
+    "rewrite": "South African President Jacob Zuma vows to seize land from white citizens",
+    "clickbait_before": 0.5,
+    "clickbait_after": 0.14
+   },
+   {
+    "original": "Review: A ‘Sweeney Todd’ That Gets Into Your Face",
+    "rewrite": "A review of the site-specific Sweeney Todd production at Barrow Street Theater",
+    "clickbait_before": 0.61,
+    "clickbait_after": 0.28
+   },
+   {
+    "original": "Perspective: This man could soon be handling America’s most politically charged investigation",
+    "rewrite": "Rod J. Rosenstein nominated for deputy attorney general position",
+    "clickbait_before": 0.7,
+    "clickbait_after": 0.11
+   },
+   {
+    "original": "takes\n1\n2\nknow\n1",
+    "rewrite": "Joy Behar says President-elect Donald Trump has mental illness",
+    "clickbait_before": 0.87,
+    "clickbait_after": 0.16
+   },
+   {
+    "original": "The #pilot fainted in the cockpit after being completely #intoxicated",
+    "rewrite": "Canadian pilot arrested after fainting in cockpit while intoxicated",
+    "clickbait_before": 0.53,
+    "clickbait_after": 0.26
+   },
+   {
+    "original": "#ICYMI: Top #news stories from the day that was",
+    "rewrite": "Shoe thrown at Punjab Chief Minister Parkash Singh Badal during election rally",
+    "clickbait_before": 0.82,
+    "clickbait_after": 0.18
+   },
+   {
+    "original": "\"That’s sad, Ted. That’s sad.\"",
+    "rewrite": "Ted Koppel tells Sean Hannity that his opinion show is bad for America",
+    "clickbait_before": 0.82,
+    "clickbait_after": 0.2
+   },
+   {
+    "original": "NEW MUSIC ✨🙌🏾\n\n❤️ @sza x @trvisxx ❤️\n\n\"Love Galore\"",
+    "rewrite": "SZA releases new song and music video Love Galore featuring Travis Scott",
+    "clickbait_before": 0.65,
+    "clickbait_after": 0.17
+   }
+  ]
+ }
+}

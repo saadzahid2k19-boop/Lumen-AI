@@ -1,0 +1,129 @@
+{
+ "gpu": {
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "memory_gb": 8.5,
+  "compute_capability": "12.0",
+  "gpu_seconds": 0.508,
+  "cpu_seconds_estimate": 4.37,
+  "gpu_speedup": 9
+ },
+ "mind_small": {
+  "train": {
+   "articles": 51282,
+   "impressions": 156965,
+   "users": 50000,
+   "first": "2019-11-09 00:00:19",
+   "last": "2019-11-14 23:59:13",
+   "articles_shown_per_impression": {
+    "average": 37.2,
+    "max": 299
+   },
+   "clicks_per_impression": 1.51,
+   "click_rate_percent": 4.04,
+   "history_length": {
+    "average": 32.5,
+    "median": 19,
+    "empty_percent": 2.1
+   }
+  },
+  "dev": {
+   "articles": 42416,
+   "impressions": 73152,
+   "users": 50000,
+   "first": "2019-11-15 00:00:01",
+   "last": "2019-11-15 23:58:03",
+   "articles_shown_per_impression": {
+    "average": 37.5,
+    "max": 295
+   },
+   "clicks_per_impression": 1.52,
+   "click_rate_percent": 4.06,
+   "history_length": {
+    "average": 32.3,
+    "median": 19,
+    "empty_percent": 3.0
+   }
+  },
+  "new_in_dev": {
+   "users_never_seen_in_train_percent": 88.1,
+   "candidate_articles_never_clicked_in_train_percent": 65.8
+  },
+  "categories": {
+   "news": 15774,
+   "sports": 14510,
+   "finance": 3107,
+   "foodanddrink": 2551,
+   "lifestyle": 2479,
+   "travel": 2350,
+   "video": 2068,
+   "weather": 2048,
+   "health": 1885,
+   "autos": 1639,
+   "tv": 889,
+   "music": 769,
+   "movies": 606,
+   "entertainment": 587,
+   "kids": 17,
+   "middleeast": 2,
+   "northamerica": 1
+  },
+  "title_words": {
+   "average": 10.8,
+   "max": 48
+  },
+  "abstract_missing_percent": 5.2,
+  "sample_titles": [
+   [
+    "travel",
+    "40 years and counting: Ross Township honors Rico's Restaurant"
+   ],
+   [
+    "news",
+    "U.S. to pull last troops from north Syria as Turkey presses offensive against Kurds"
+   ],
+   [
+    "news",
+    "Opera star Jessye Norman's funeral set for Georgia hometown"
+   ],
+   [
+    "sports",
+    "Romeo Langford assigned to G League"
+   ],
+   [
+    "travel",
+    "1 injured in crash on I-65 near Lebanon Junction"
+   ],
+   [
+    "news",
+    "3 men arrested in Pella Walmart 'shoplifting scheme'"
+   ],
+   [
+    "news",
+    "We Can't Actually Keep Syria's Oil, but Lindsey Graham Wants Trump to Think We Can"
+   ],
+   [
+    "finance",
+    "Proposed minimum wage increase could have adverse impacts on Florida economy, UCF economist says"
+   ],
+   [
+    "foodanddrink",
+    "The Tastiest, Most Festive Snacks To Serve On Christmas Eve"
+   ],
+   [
+    "video",
+    "Clyburn: 1 word no president should apply to himself"
+   ],
+   [
+    "travel",
+    "VERIFY: Are sex traffickers posing as church members at Lenox Square Mall?"
+   ],
+   [
+    "news",
+    "Watch lawmakers grill diplomats in first day of public impeachment hearings"
+   ]
+  ]
+ }
+}

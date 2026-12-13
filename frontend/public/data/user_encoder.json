@@ -1,0 +1,77 @@
+{
+ "heads": 8,
+ "dtype": "float32",
+ "tensors": {
+  "start": {
+   "offset": 0,
+   "shape": [
+    256
+   ]
+  },
+  "in_w": {
+   "offset": 256,
+   "shape": [
+    768,
+    256
+   ]
+  },
+  "in_b": {
+   "offset": 196864,
+   "shape": [
+    768
+   ]
+  },
+  "out_w": {
+   "offset": 197632,
+   "shape": [
+    256,
+    256
+   ]
+  },
+  "out_b": {
+   "offset": 263168,
+   "shape": [
+    256
+   ]
+  },
+  "ln_w": {
+   "offset": 263424,
+   "shape": [
+    256
+   ]
+  },
+  "ln_b": {
+   "offset": 263680,
+   "shape": [
+    256
+   ]
+  },
+  "pool1_w": {
+   "offset": 263936,
+   "shape": [
+    128,
+    256
+   ]
+  },
+  "pool1_b": {
+   "offset": 296704,
+   "shape": [
+    128
+   ]
+  },
+  "pool2_w": {
+   "offset": 296832,
+   "shape": [
+    1,
+    128
+   ]
+  },
+  "pool2_b": {
+   "offset": 296960,
+   "shape": [
+    1
+   ]
+  }
+ },
+ "numbers": 296961
+}

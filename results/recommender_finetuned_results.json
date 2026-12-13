@@ -1,0 +1,68 @@
+{
+ "test_day": "2019-11-15 (MIND small dev)",
+ "fine_tuned": {
+  "auc": 0.6469,
+  "mrr": 0.2999,
+  "ndcg@5": 0.3308,
+  "ndcg@10": 0.395,
+  "impressions": 73152
+ },
+ "training": [
+  {
+   "epoch": 1,
+   "train_loss": 1.4026,
+   "valid_auc": 0.6472,
+   "valid_ndcg@10": 0.3642,
+   "minutes": 14.7
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.3365,
+   "valid_auc": 0.6509,
+   "valid_ndcg@10": 0.3722,
+   "minutes": 14.2
+  }
+ ],
+ "frozen_headlines_step1": {
+  "auc": 0.6394,
+  "mrr": 0.2966,
+  "ndcg@5": 0.3265,
+  "ndcg@10": 0.3908,
+  "impressions": 73152
+ },
+ "baselines_step1": {
+  "random": {
+   "auc": 0.5008,
+   "mrr": 0.2189,
+   "ndcg@5": 0.2239,
+   "ndcg@10": 0.2868,
+   "impressions": 73152
+  },
+  "most_popular": {
+   "auc": 0.5318,
+   "mrr": 0.2382,
+   "ndcg@5": 0.246,
+   "ndcg@10": 0.3098,
+   "impressions": 73152
+  },
+  "same_topic_as_history": {
+   "auc": 0.5966,
+   "mrr": 0.2716,
+   "ndcg@5": 0.2909,
+   "ndcg@10": 0.3535,
+   "impressions": 73152
+  },
+  "headline_similarity": {
+   "auc": 0.6262,
+   "mrr": 0.2982,
+   "ndcg@5": 0.3241,
+   "ndcg@10": 0.385,
+   "impressions": 73152
+  }
+ },
+ "history_clicks_used": 30,
+ "bge_layers_learning": "4 of 12",
+ "numbers_learning": 7567969,
+ "gpu_memory_peak_gb": 2.32,
+ "published_reference": "NRMS on MIND small is usually reported around AUC 0.66-0.68"
+}

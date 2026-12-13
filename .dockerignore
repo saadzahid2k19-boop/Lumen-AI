@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+config.json
+.env
+data
+models
+logs
+results
+frontend/node_modules
+frontend/dist
+frontend/public/textures
+screenshots
+.git

@@ -1,0 +1,66 @@
+[
+ {
+  "path": ".gitattributes",
+  "size": 2461
+ },
+ {
+  "path": "MINDdemo_dev.zip",
+  "size": 10080022
+ },
+ {
+  "path": "MINDdemo_train.zip",
+  "size": 17372879
+ },
+ {
+  "path": "MINDdemo_utils.zip",
+  "size": 97292694
+ },
+ {
+  "path": "MINDlarge_dev.zip",
+  "size": 103592887
+ },
+ {
+  "path": "MINDlarge_test.zip",
+  "size": 605776206
+ },
+ {
+  "path": "MINDlarge_train.zip",
+  "size": 531360717
+ },
+ {
+  "path": "MINDlarge_utils.zip",
+  "size": 150359301
+ },
+ {
+  "path": "MINDsmall_dev.zip",
+  "size": 30948560
+ },
+ {
+  "path": "MINDsmall_train.zip",
+  "size": 52994575
+ },
+ {
+  "path": "MINDsmall_utils.zip",
+  "size": 155178106
+ },
+ {
+  "path": "README.md",
+  "size": 1331
+ },
+ {
+  "path": "lstur.zip",
+  "size": 21715866
+ },
+ {
+  "path": "naml.zip",
+  "size": 74374838
+ },
+ {
+  "path": "npa.zip",
+  "size": 21715857
+ },
+ {
+  "path": "nrms.zip",
+  "size": 21715833
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "0% exploration": {
+  "clicks_caught": 0.526,
+  "ndcg@10": 0.2958,
+  "topics_in_feed": 5.3618,
+  "new_topic_share": 0.2668,
+  "explored_click_rate_percent": null,
+  "impressions": 52223
+ },
+ "10% exploration": {
+  "clicks_caught": 0.5106,
+  "ndcg@10": 0.2891,
+  "topics_in_feed": 5.7194,
+  "new_topic_share": 0.3291,
+  "explored_click_rate_percent": 2.96,
+  "impressions": 52223
+ },
+ "20% exploration": {
+  "clicks_caught": 0.4943,
+  "ndcg@10": 0.2803,
+  "topics_in_feed": 5.9482,
+  "new_topic_share": 0.3894,
+  "explored_click_rate_percent": 2.9,
+  "impressions": 52223
+ },
+ "30% exploration": {
+  "clicks_caught": 0.4783,
+  "ndcg@10": 0.2704,
+  "topics_in_feed": 6.103,
+  "new_topic_share": 0.4479,
+  "explored_click_rate_percent": 2.92,
+  "impressions": 52223
+ }
+}
